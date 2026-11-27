@@ -9,7 +9,7 @@ welcome to my code nest :3
 🏫 USC
 📜 Computer Engineering & Computer Science, minor in Cinematic Arts 𝄞⨾𓍢ִ໋⋆🎞️ 𖥔 ݁ ˖
 🌱 working on web development // hardware projects 
-🤖 Languages: C/C++, HTML, CSS, JSX, React
+🤖 Languages: C/C++, HTML, CSS, JSX, React, Python
 ✏️ Interests: coding (duh), crocheting, playing/listening to music,
     watching movies/anime, eating good food, + more :> 
 ```
